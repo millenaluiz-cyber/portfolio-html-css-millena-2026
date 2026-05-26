@@ -1,1 +1,38 @@
+body{
+  background: #04084F;
+  strong{
+    color: red;
+  }
+  h1{
+  color: #B00C05;
+  texr-align: center ;
+    span{
+      border: 1px solid black;
+      padding: 10px;
+    }
+}
+  p{
+    text-align: center ;
+  }
+  img{
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 600%;
+    margin-left:auto;
+    margin-ringht: auto;
+  }
+  footer{
+    text-align: certer;
+    strong{
+      color:red;
+    }
+  }
+}
 
+footer {
+  text-align: center;
+  strong{
+    color: #B00C05;
+  }
+}
